@@ -93,7 +93,7 @@
    "methode": "html"
   },
   "Philibert": {
-   "diag": "3 page(s) lue(s), 1166 liens, écartés ex. : One Piece The Card Game - OP-14 - The Azure Sea's Seven - Japanese 24  | One Piece The Card Game - OP-17 The World's Strongest Warriors - Japan",
+   "diag": "3 page(s) lue(s), 1251 liens, écartés ex. : One Piece The Card Game - OP-14 - The Azure Sea's Seven - Japanese 24  | One Piece The Card Game - OP-17 The World's Strongest Warriors - Japan",
    "methode": "html",
    "modele": "/recherche?controller=search&search_query={q}"
   },
@@ -111,7 +111,7 @@
    "modele": "/search?text={q}"
   },
   "Shop TCG": {
-   "diag": "3 page(s) lue(s), 370 liens, écartés ex. : Display One Piece OP-17 JP Bandai 129,90 € Continuer mes achats Stock  | Display One Piece OP-17 JP Bandai 129,90 € Continuer mes achats Stock ",
+   "diag": "3 page(s) lue(s), 371 liens, écartés ex. : Display One Piece OP-17 JP Bandai 129,90 € Continuer mes achats Stock  | Display One Piece OP-17 JP Bandai 129,90 € Continuer mes achats Stock ",
    "methode": "html"
   },
   "Smyths Toys": {
@@ -121,7 +121,7 @@
    "methode": "html"
   },
   "Ultrajeux": {
-   "diag": "1 page(s) lue(s), 468 liens, écartés ex. : Tin Box Tin Box cat 1 2 37 tin box | Mini-Tin Mini-Tin cat 1 4 488 mini tin",
+   "diag": "1 page(s) lue(s), 470 liens, écartés ex. : Tin Box Tin Box cat 1 2 37 tin box | Mini-Tin Mini-Tin cat 1 4 488 mini tin",
    "methode": "html"
   },
   "Underpaid Collectibles": {
@@ -412,6 +412,7 @@
   "https://www.play-in.com/fr/produit/663265/display-de-24-boosters-op-17-les-guerriers-les-plus-puissants-au-monde-one-piece-en": false,
   "https://www.play-in.com/fr/produit/685638/display-de-24-boosters-one-piece-tcg-la-domination-de-dieu-op-18-fr": false,
   "https://www.poke-geek.fr/fr-us/products/display-one-piece-op-18-la-domination-de-dieu-24-boosters-francais": true,
+  "https://www.poke-geek.fr/fr-us/products/display-one-piece-op-18-the-dominance-of-god-24-boosters-anglais": true,
   "https://www.poke-geek.fr/fr-us/products/one-piece-ts03-tin-pack-set-03-francais": false,
   "https://www.poke-geek.fr/products/24-boosters-one-piece-card-game-eb01-extra-booster-memorial-collection-anglais-precommande": false,
   "https://www.poke-geek.fr/products/boite-24-boosters-one-piece-op15-eb04-adventure-on-kamis-island-en": false,
@@ -454,6 +455,7 @@
   "https://www.poke-geek.fr/products/display-one-piece-card-game-two-legends-op-08-version-anglaise": false,
   "https://www.poke-geek.fr/products/display-one-piece-eb03-heroines-edition-anglais": false,
   "https://www.poke-geek.fr/products/display-one-piece-op-18-la-domination-de-dieu-24-boosters-francais": true,
+  "https://www.poke-geek.fr/products/display-one-piece-op-18-the-dominance-of-god-24-boosters-anglais": true,
   "https://www.poke-geek.fr/products/display-one-piece-op06-anglais": false,
   "https://www.poke-geek.fr/products/display-one-piece-tcg-sang-royal-op10-24-boosters-edition-fr-scelle": false,
   "https://www.poke-geek.fr/products/display-op-11-des-poings-vifs-comme-l-eclair-francais-one-piece-card-game": false,
