@@ -30,10 +30,11 @@
  ],
  "methodes": {
   "1001Hobbies": {
-   "methode": "html"
+   "methode": "html",
+   "modele": "/recherche?controller=search&s={q}"
   },
   "BCD Jeux": {
-   "diag": "1 page(s) lue(s), 257 liens",
+   "diag": "1 page(s) lue(s), 257 liens, écartés ex. : Disney Lorcana TCG - Chapitre 14 Hyperia City : Display de 24 Boosters",
    "methode": "html"
   },
   "Blazing Tail": {
@@ -77,7 +78,7 @@
    "modele": "/?s={q}&post_type=product"
   },
   "Micromania": {
-   "diag": "1 page(s) lue(s), 0 liens",
+   "diag": "1 page(s) lue(s), 121 liens, écartés ex. : Box de Boosters One Piece Box de Boosters One Piece box de boosters On | Protection Display Anti Uv Pokemon 5mm | Evoretro Protection Display A",
    "methode": "html"
   },
   "Next Hobby": {
@@ -89,11 +90,11 @@
    "methode": "shopify"
   },
   "Parkage": {
-   "diag": "3 page(s) lue(s), 54 liens",
+   "diag": "3 page(s) lue(s), 57 liens",
    "methode": "html"
   },
   "Philibert": {
-   "diag": "3 page(s) lue(s), 1251 liens, écartés ex. : One Piece The Card Game - OP-14 - The Azure Sea's Seven - Japanese 24  | One Piece The Card Game - OP-17 The World's Strongest Warriors - Japan",
+   "diag": "3 page(s) lue(s), 1257 liens, écartés ex. : One Piece The Card Game - OP-14 - The Azure Sea's Seven - Japanese 24  | One Piece The Card Game - OP-17 The World's Strongest Warriors - Japan",
    "methode": "html",
    "modele": "/recherche?controller=search&search_query={q}"
   },
@@ -102,7 +103,7 @@
    "modele": "/?s={q}&post_type=product"
   },
   "Play-In": {
-   "diag": "1 page(s) lue(s), 37 liens",
+   "diag": "1 page(s) lue(s), 38 liens",
    "methode": "html",
    "modele": "/recherche?controller=search&s={q}"
   },
@@ -111,7 +112,7 @@
    "modele": "/search?text={q}"
   },
   "Shop TCG": {
-   "diag": "3 page(s) lue(s), 368 liens, écartés ex. : Display One Piece OP-17 JP Bandai 129,90 € Continuer mes achats Stock  | Display One Piece OP-17 JP Bandai 129,90 € Continuer mes achats Stock ",
+   "diag": "3 page(s) lue(s), 369 liens, écartés ex. : Display One Piece OP-17 JP Bandai 129,90 € Continuer mes achats Stock  | Display One Piece OP-17 JP Bandai 129,90 € Continuer mes achats Stock ",
    "methode": "html"
   },
   "Smyths Toys": {
@@ -208,6 +209,7 @@
   "https://lorenzone.fr/products/display-the-four-emperors-op-09": false,
   "https://lorenzone.fr/products/double-pack-les-sept-de-la-mer-dazur-op14-eb04": false,
   "https://lorenzone.fr/products/mini-tin-sang-royal-op10": false,
+  "https://nexthobby.fr/produit/one-piece-card-game-eb-05-heroines-edition-vol-2-display-24-boosters/": false,
   "https://nexthobby.fr/produit/one-piece-card-game-op-14-les-sept-de-la-mer-dazur-display-24-boosters/": true,
   "https://nexthobby.fr/produit/one-piece-card-game-op-17-the-worlds-strongest-warriors-display-24-boosters-anglais/": false,
   "https://nexthobby.fr/produit/one-piece-card-game-op-18-the-dominance-of-god-display-24-boosters-anglais/": false,
@@ -330,6 +332,7 @@
   "https://underpaidcollectibles.com/en/products/one-piece-two-legends-op08-display-en?_pos=24&_sid=c9f9ed91f&_ss=r": false,
   "https://underpaidcollectibles.com/en/products/one-piece-two-legends-op08-display-en?_pos=24&_sid=ccbd54ae8&_ss=r": false,
   "https://underpaidcollectibles.com/en/products/one-piece-two-legends-op08-display-en?_pos=24&_sid=cd1792048&_ss=r": false,
+  "https://www.1001hobbies.fr/one-piece/903425-bandai-opts03fr-one-piece-ts03-tin-pack-set-03-6-mod-12-4582770066807.html": false,
   "https://www.bcd-jeux.fr/one-piece-tcg/34298-one-piece-op14-les-7-de-la-mer-d-azur-booster-display-24-bandai-4582769923357.html": true,
   "https://www.bcd-jeux.fr/one-piece-tcg/34367-one-piece-ts02-tin-pack-set-02-portgas-d-ace-bandai.html": true,
   "https://www.bcd-jeux.fr/one-piece-tcg/34368-one-piece-ts02-tin-pack-set-02-sabo-bandai.html": true,
