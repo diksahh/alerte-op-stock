@@ -94,7 +94,7 @@
    "methode": "html"
   },
   "Philibert": {
-   "diag": "3 page(s) lue(s), 1254 liens, écartés ex. : One Piece The Card Game - OP-14 - The Azure Sea's Seven - Japanese 24  | One Piece The Card Game - OP-17 The World's Strongest Warriors - Japan",
+   "diag": "3 page(s) lue(s), 1257 liens, écartés ex. : One Piece The Card Game - OP-14 - The Azure Sea's Seven - Japanese 24  | One Piece The Card Game - OP-17 The World's Strongest Warriors - Japan",
    "methode": "html",
    "modele": "/recherche?controller=search&search_query={q}"
   },
@@ -122,7 +122,7 @@
    "methode": "html"
   },
   "Ultrajeux": {
-   "diag": "1 page(s) lue(s), 469 liens, écartés ex. : Tin Box Tin Box cat 1 2 37 tin box | Mini-Tin Mini-Tin cat 1 4 488 mini tin",
+   "diag": "1 page(s) lue(s), 470 liens, écartés ex. : Tin Box Tin Box cat 1 2 37 tin box | Mini-Tin Mini-Tin cat 1 4 488 mini tin",
    "methode": "html"
   },
   "Underpaid Collectibles": {
@@ -213,7 +213,7 @@
   "https://nexthobby.fr/produit/one-piece-card-game-eb-05-heroines-edition-vol-2-display-24-boosters/": false,
   "https://nexthobby.fr/produit/one-piece-card-game-op-14-les-sept-de-la-mer-dazur-display-24-boosters/": true,
   "https://nexthobby.fr/produit/one-piece-card-game-op-17-the-worlds-strongest-warriors-display-24-boosters-anglais/": false,
-  "https://nexthobby.fr/produit/one-piece-card-game-op-18-the-dominance-of-god-display-24-boosters-anglais/": false,
+  "https://nexthobby.fr/produit/one-piece-card-game-op-18-the-dominance-of-god-display-24-boosters-anglais/": true,
   "https://nexthobby.fr/produit/one-piece-card-game-ts-03-tin-set-vol-3-anglais/": false,
   "https://nexthobby.fr/produit/one-piece-op-17-les-guerriers-les-plus-puissants-au-monde-display-24-boosters/": false,
   "https://nexthobby.fr/produit/protection-acrylique-pour-boite-de-boosters-one-piece-display-en-fr-op-04/": false,
@@ -275,6 +275,7 @@
   "https://outpostbrussels.be/products/one-piece-op14-booster-display-en": false,
   "https://outpostbrussels.be/products/one-piece-prb-02-en": false,
   "https://underpaidcollectibles.com/en-us/collections/tcgs/products/one-piece-tcg-the-dominance-of-god-op-18-display": true,
+  "https://underpaidcollectibles.com/en-us/products/one-piece-tcg-the-dominance-of-god-op-18-display?_pos=1&_sid=da0da6291&_ss=r": true,
   "https://underpaidcollectibles.com/en/collections/tcgs/products/one-piece-tcg-the-dominance-of-god-op-18-display": true,
   "https://underpaidcollectibles.com/en/products/one-piece-card-game-adventure-on-kamis-island-op15-booster-display-24-packs-en": false,
   "https://underpaidcollectibles.com/en/products/one-piece-op11-fist-of-the-divine-speed-display-en": false,
@@ -284,7 +285,9 @@
   "https://underpaidcollectibles.com/en/products/one-piece-royal-blood-op10-display-en?_pos=22&_sid=ca4007258&_ss=r": false,
   "https://underpaidcollectibles.com/en/products/one-piece-tcg-op16-the-time-of-battle-display-en": false,
   "https://underpaidcollectibles.com/en/products/one-piece-tcg-the-dominance-of-god-op-18-display?_pos=1&_sid=1400d7410&_ss=r": true,
+  "https://underpaidcollectibles.com/en/products/one-piece-tcg-the-dominance-of-god-op-18-display?_pos=1&_sid=da0da6291&_ss=r": true,
   "https://underpaidcollectibles.com/en/products/one-piece-tcg-the-dominance-of-god-op-18-display?_pos=3&_sid=00b14ae76&_ss=r": true,
+  "https://underpaidcollectibles.com/en/products/one-piece-tcg-the-dominance-of-god-op-18-display?_pos=3&_sid=ec8570323&_ss=r": true,
   "https://underpaidcollectibles.com/en/products/one-piece-two-legends-op08-display-en": false,
   "https://underpaidcollectibles.com/en/products/one-piece-two-legends-op08-display-en?_pos=20&_sid=0603d12ab&_ss=r": false,
   "https://underpaidcollectibles.com/en/products/one-piece-two-legends-op08-display-en?_pos=20&_sid=75b61568e&_ss=r": false,
