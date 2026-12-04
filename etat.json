@@ -34,7 +34,7 @@
    "modele": "/recherche?controller=search&s={q}"
   },
   "BCD Jeux": {
-   "diag": "1 page(s) lue(s), 257 liens, écartés ex. : Disney Lorcana TCG - Chapitre 14 Hyperia City : Display de 24 Boosters",
+   "diag": "1 page(s) lue(s), 257 liens",
    "methode": "html"
   },
   "Blazing Tail": {
@@ -78,7 +78,7 @@
    "modele": "/?s={q}&post_type=product"
   },
   "Micromania": {
-   "diag": "1 page(s) lue(s), 121 liens, écartés ex. : Box de Boosters One Piece Box de Boosters One Piece box de boosters On | Protection Display Anti Uv Pokemon 5mm | Evoretro Protection Display A",
+   "diag": "1 page(s) lue(s), 120 liens, écartés ex. : Box de Boosters One Piece Box de Boosters One Piece box de boosters On | Protection Display Anti Uv Pokemon 5mm | Evoretro Protection Display A",
    "methode": "html"
   },
   "Next Hobby": {
@@ -94,7 +94,7 @@
    "methode": "html"
   },
   "Philibert": {
-   "diag": "3 page(s) lue(s), 1257 liens, écartés ex. : One Piece The Card Game - OP-14 - The Azure Sea's Seven - Japanese 24  | One Piece The Card Game - OP-17 The World's Strongest Warriors - Japan",
+   "diag": "3 page(s) lue(s), 1254 liens, écartés ex. : One Piece The Card Game - OP-14 - The Azure Sea's Seven - Japanese 24  | One Piece The Card Game - OP-17 The World's Strongest Warriors - Japan",
    "methode": "html",
    "modele": "/recherche?controller=search&search_query={q}"
   },
@@ -122,12 +122,12 @@
    "methode": "html"
   },
   "Ultrajeux": {
-   "diag": "1 page(s) lue(s), 468 liens, écartés ex. : Tin Box Tin Box cat 1 2 37 tin box | Mini-Tin Mini-Tin cat 1 4 488 mini tin",
+   "diag": "1 page(s) lue(s), 469 liens, écartés ex. : Tin Box Tin Box cat 1 2 37 tin box | Mini-Tin Mini-Tin cat 1 4 488 mini tin",
    "methode": "html"
   },
   "Underpaid Collectibles": {
    "methode": "html",
-   "modele": "/?s={q}&post_type=product"
+   "modele": "/search?q={q}&type=product"
   },
   "Wethenew": {
    "methode": "html"
@@ -209,6 +209,7 @@
   "https://lorenzone.fr/products/display-the-four-emperors-op-09": false,
   "https://lorenzone.fr/products/double-pack-les-sept-de-la-mer-dazur-op14-eb04": false,
   "https://lorenzone.fr/products/mini-tin-sang-royal-op10": false,
+  "https://nexthobby.fr/produit/one-piece-card-game-eb-05-heroines-edition-vol-2-display-24-boosters-anglais/": true,
   "https://nexthobby.fr/produit/one-piece-card-game-eb-05-heroines-edition-vol-2-display-24-boosters/": false,
   "https://nexthobby.fr/produit/one-piece-card-game-op-14-les-sept-de-la-mer-dazur-display-24-boosters/": true,
   "https://nexthobby.fr/produit/one-piece-card-game-op-17-the-worlds-strongest-warriors-display-24-boosters-anglais/": false,
@@ -282,6 +283,8 @@
   "https://underpaidcollectibles.com/en/products/one-piece-royal-blood-op10-display-en?_pos=22&_sid=0603d12ab&_ss=r": false,
   "https://underpaidcollectibles.com/en/products/one-piece-royal-blood-op10-display-en?_pos=22&_sid=ca4007258&_ss=r": false,
   "https://underpaidcollectibles.com/en/products/one-piece-tcg-op16-the-time-of-battle-display-en": false,
+  "https://underpaidcollectibles.com/en/products/one-piece-tcg-the-dominance-of-god-op-18-display?_pos=1&_sid=1400d7410&_ss=r": true,
+  "https://underpaidcollectibles.com/en/products/one-piece-tcg-the-dominance-of-god-op-18-display?_pos=3&_sid=00b14ae76&_ss=r": true,
   "https://underpaidcollectibles.com/en/products/one-piece-two-legends-op08-display-en": false,
   "https://underpaidcollectibles.com/en/products/one-piece-two-legends-op08-display-en?_pos=20&_sid=0603d12ab&_ss=r": false,
   "https://underpaidcollectibles.com/en/products/one-piece-two-legends-op08-display-en?_pos=20&_sid=75b61568e&_ss=r": false,
