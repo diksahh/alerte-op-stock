@@ -67,7 +67,7 @@
   },
   "Le Comptoir des Écoliers": {},
   "LorenZone": {
-   "diag": "1175 produits lus sur le site, écartés ex. : Display - Les Guerriers Les Plus Puissants Au Monde / OP-17 (Japonais) | Display - Deck Pour Débutant",
+   "diag": "1181 produits lus sur le site, écartés ex. : Display - Les Guerriers Les Plus Puissants Au Monde / OP-17 (Japonais) | Display - Deck Pour Débutant",
    "methode": "shopify"
   },
   "Ludum": {
@@ -122,7 +122,7 @@
    "methode": "html"
   },
   "Ultrajeux": {
-   "diag": "1 page(s) lue(s), 470 liens, écartés ex. : Tin Box Tin Box cat 1 2 37 tin box | Mini-Tin Mini-Tin cat 1 4 488 mini tin",
+   "diag": "1 page(s) lue(s), 471 liens, écartés ex. : Tin Box Tin Box cat 1 2 37 tin box | Mini-Tin Mini-Tin cat 1 4 488 mini tin",
    "methode": "html"
   },
   "Underpaid Collectibles": {
@@ -275,6 +275,7 @@
   "https://outpostbrussels.be/products/one-piece-op14-booster-display-en": false,
   "https://outpostbrussels.be/products/one-piece-prb-02-en": false,
   "https://underpaidcollectibles.com/en-us/collections/tcgs/products/one-piece-tcg-the-dominance-of-god-op-18-display": true,
+  "https://underpaidcollectibles.com/en-us/products/one-piece-tcg-the-dominance-of-god-op-18-display?_pos=1&_sid=4bb32d77c&_ss=r": true,
   "https://underpaidcollectibles.com/en-us/products/one-piece-tcg-the-dominance-of-god-op-18-display?_pos=1&_sid=da0da6291&_ss=r": true,
   "https://underpaidcollectibles.com/en/collections/tcgs/products/one-piece-tcg-the-dominance-of-god-op-18-display": true,
   "https://underpaidcollectibles.com/en/products/one-piece-card-game-adventure-on-kamis-island-op15-booster-display-24-packs-en": false,
@@ -285,8 +286,10 @@
   "https://underpaidcollectibles.com/en/products/one-piece-royal-blood-op10-display-en?_pos=22&_sid=ca4007258&_ss=r": false,
   "https://underpaidcollectibles.com/en/products/one-piece-tcg-op16-the-time-of-battle-display-en": false,
   "https://underpaidcollectibles.com/en/products/one-piece-tcg-the-dominance-of-god-op-18-display?_pos=1&_sid=1400d7410&_ss=r": true,
+  "https://underpaidcollectibles.com/en/products/one-piece-tcg-the-dominance-of-god-op-18-display?_pos=1&_sid=4bb32d77c&_ss=r": true,
   "https://underpaidcollectibles.com/en/products/one-piece-tcg-the-dominance-of-god-op-18-display?_pos=1&_sid=da0da6291&_ss=r": true,
   "https://underpaidcollectibles.com/en/products/one-piece-tcg-the-dominance-of-god-op-18-display?_pos=3&_sid=00b14ae76&_ss=r": true,
+  "https://underpaidcollectibles.com/en/products/one-piece-tcg-the-dominance-of-god-op-18-display?_pos=3&_sid=cdb58db39&_ss=r": true,
   "https://underpaidcollectibles.com/en/products/one-piece-tcg-the-dominance-of-god-op-18-display?_pos=3&_sid=ec8570323&_ss=r": true,
   "https://underpaidcollectibles.com/en/products/one-piece-two-legends-op08-display-en": false,
   "https://underpaidcollectibles.com/en/products/one-piece-two-legends-op08-display-en?_pos=20&_sid=0603d12ab&_ss=r": false,
