@@ -34,7 +34,7 @@
    "modele": "/recherche?controller=search&s={q}"
   },
   "BCD Jeux": {
-   "diag": "1 page(s) lue(s), 257 liens, écartés ex. : Riftbound : Radiance - Display 24 booster EN 119,90 € Riftbound : Radi",
+   "diag": "1 page(s) lue(s), 257 liens",
    "methode": "html"
   },
   "Blazing Tail": {
@@ -67,7 +67,7 @@
   },
   "Le Comptoir des Écoliers": {},
   "LorenZone": {
-   "diag": "1183 produits lus sur le site, écartés ex. : Display - Les Guerriers Les Plus Puissants Au Monde / OP-17 (Japonais) | Display - Deck Pour Débutant",
+   "diag": "1184 produits lus sur le site, écartés ex. : Display - Les Guerriers Les Plus Puissants Au Monde / OP-17 (Japonais) | Display - Deck Pour Débutant",
    "methode": "shopify"
   },
   "Ludum": {
@@ -82,7 +82,7 @@
    "methode": "html"
   },
   "Next Hobby": {
-   "methode": "html",
+   "methode": "woo",
    "modele": "/?s={q}&post_type=product"
   },
   "Outpost Brussels": {
