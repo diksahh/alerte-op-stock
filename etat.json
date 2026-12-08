@@ -103,7 +103,7 @@
    "modele": "/?s={q}&post_type=product"
   },
   "Play-In": {
-   "diag": "1 page(s) lue(s), 35 liens",
+   "diag": "1 page(s) lue(s), 32 liens",
    "methode": "html",
    "modele": "/recherche?controller=search&s={q}"
   },
