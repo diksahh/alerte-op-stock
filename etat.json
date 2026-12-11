@@ -67,7 +67,7 @@
   },
   "Le Comptoir des Écoliers": {},
   "LorenZone": {
-   "diag": "1186 produits lus sur le site, écartés ex. : Display - Les Guerriers Les Plus Puissants Au Monde / OP-17 (Japonais) | Display - Deck Pour Débutant",
+   "diag": "1185 produits lus sur le site, écartés ex. : Display - Les Guerriers Les Plus Puissants Au Monde / OP-17 (Japonais) | Display - Deck Pour Débutant",
    "methode": "shopify"
   },
   "Ludum": {
@@ -78,7 +78,7 @@
    "modele": "/?s={q}&post_type=product"
   },
   "Micromania": {
-   "diag": "1 page(s) lue(s), 0 liens",
+   "diag": "1 page(s) lue(s), 120 liens, écartés ex. : Box de Boosters One Piece Box de Boosters One Piece box de boosters On | Protection Display Anti Uv Pokemon 5mm | Evoretro Protection Display A",
    "methode": "html"
   },
   "Next Hobby": {
@@ -94,7 +94,7 @@
    "methode": "html"
   },
   "Philibert": {
-   "diag": "3 page(s) lue(s), 1260 liens, écartés ex. : One Piece The Card Game - OP-14 - The Azure Sea's Seven - Japanese 24  | One Piece The Card Game - OP-17 The World's Strongest Warriors - Japan",
+   "diag": "3 page(s) lue(s), 1263 liens, écartés ex. : One Piece The Card Game - OP-14 - The Azure Sea's Seven - Japanese 24  | One Piece The Card Game - OP-17 The World's Strongest Warriors - Japan",
    "methode": "html",
    "modele": "/recherche?controller=search&search_query={q}"
   },
@@ -103,7 +103,7 @@
    "modele": "/?s={q}&post_type=product"
   },
   "Play-In": {
-   "diag": "1 page(s) lue(s), 33 liens",
+   "diag": "1 page(s) lue(s), 32 liens",
    "methode": "html",
    "modele": "/recherche?controller=search&s={q}"
   },
@@ -380,6 +380,8 @@
   "https://www.bcd-jeux.fr/one-piece-tcg/40606-one-piece-ts03-tin-pack-vert-fonce-set-03-shanks-bandai.html": true,
   "https://www.bcd-jeux.fr/one-piece-tcg/40607-one-piece-ts03-tin-pack-violet-set-03-boa-hancock-bandai.html": true,
   "https://www.bcd-jeux.fr/one-piece-tcg/40608-one-piece-ts03-tin-pack-rose-set-03-boa-hancock-bandai.html": true,
+  "https://www.bcd-jeux.fr/one-piece-tcg/41025-tcg-one-piece-op18-the-dominance-of-god-display-24-boosters-en-bandai-0810199503790.html": true,
+  "https://www.bcd-jeux.fr/one-piece-tcg/41027-tcg-one-piece-op18-la-domination-de-dieu-display-24-boosters-fr-bandai-0810199503806.html": true,
   "https://www.blazingtail.fr/73743-29748-display-one-piece-les-sept-de-la-mer-dazur-op14.html": false,
   "https://www.blazingtail.fr/73743-display-one-piece-les-sept-de-la-mer-dazur-op14.html": false,
   "https://www.blazingtail.fr/73796-one-piece-booster-sous-blister-the-best-prb01-en-francais.html": false,
@@ -451,8 +453,11 @@
   "https://www.play-in.com/fr/produit/663265/display-de-24-boosters-op-17-les-guerriers-les-plus-puissants-au-monde-one-piece-en": false,
   "https://www.play-in.com/fr/produit/685638/display-de-24-boosters-one-piece-tcg-la-domination-de-dieu-op-18-fr": false,
   "https://www.play-in.com/fr/produit/685640/display-de-24-boosters-one-piece-tcg-la-domination-de-dieu-op-18-en": true,
+  "https://www.poke-geek.fr/fr-us/products/display-one-piece-eb-05-24-boosters-francais?_pos=3&_sid=654f723da&_ss=r": true,
   "https://www.poke-geek.fr/fr-us/products/display-one-piece-op-18-la-domination-de-dieu-24-boosters-francais": true,
+  "https://www.poke-geek.fr/fr-us/products/display-one-piece-op-18-la-domination-de-dieu-24-boosters-francais?_pos=1&_sid=654f723da&_ss=r": true,
   "https://www.poke-geek.fr/fr-us/products/display-one-piece-op-18-the-dominance-of-god-24-boosters-anglais": true,
+  "https://www.poke-geek.fr/fr-us/products/display-one-piece-op17-the-worlds-strongest-warriors-24-boosters-anglais?_pos=9&_sid=654f723da&_ss=r": true,
   "https://www.poke-geek.fr/fr-us/products/one-piece-ts03-tin-pack-set-03-francais": false,
   "https://www.poke-geek.fr/products/24-boosters-one-piece-card-game-eb01-extra-booster-memorial-collection-anglais-precommande": false,
   "https://www.poke-geek.fr/products/boite-24-boosters-one-piece-op15-eb04-adventure-on-kamis-island-en": false,
@@ -493,12 +498,17 @@
   "https://www.poke-geek.fr/products/display-one-piece-card-game-prb-02-the-best-vol-2-francais": false,
   "https://www.poke-geek.fr/products/display-one-piece-card-game-romance-dawn-op01": false,
   "https://www.poke-geek.fr/products/display-one-piece-card-game-two-legends-op-08-version-anglaise": false,
+  "https://www.poke-geek.fr/products/display-one-piece-eb-05-24-boosters-francais?_pos=3&_sid=654f723da&_ss=r": true,
+  "https://www.poke-geek.fr/products/display-one-piece-eb-05-24-boosters-francais?_pos=5&_sid=afcce5f28&_ss=r": true,
   "https://www.poke-geek.fr/products/display-one-piece-eb03-heroines-edition-anglais": false,
   "https://www.poke-geek.fr/products/display-one-piece-op-18-la-domination-de-dieu-24-boosters-francais": true,
   "https://www.poke-geek.fr/products/display-one-piece-op-18-la-domination-de-dieu-24-boosters-francais?_pos=1&_sid=4ed51f0ee&_ss=r": true,
+  "https://www.poke-geek.fr/products/display-one-piece-op-18-la-domination-de-dieu-24-boosters-francais?_pos=1&_sid=654f723da&_ss=r": true,
+  "https://www.poke-geek.fr/products/display-one-piece-op-18-la-domination-de-dieu-24-boosters-francais?_pos=1&_sid=afcce5f28&_ss=r": true,
   "https://www.poke-geek.fr/products/display-one-piece-op-18-la-domination-de-dieu-24-boosters-francais?_pos=1&_sid=e04c8186d&_ss=r": true,
   "https://www.poke-geek.fr/products/display-one-piece-op-18-the-dominance-of-god-24-boosters-anglais": true,
   "https://www.poke-geek.fr/products/display-one-piece-op06-anglais": false,
+  "https://www.poke-geek.fr/products/display-one-piece-op17-the-worlds-strongest-warriors-24-boosters-anglais?_pos=9&_sid=654f723da&_ss=r": true,
   "https://www.poke-geek.fr/products/display-one-piece-tcg-sang-royal-op10-24-boosters-edition-fr-scelle": false,
   "https://www.poke-geek.fr/products/display-op-11-des-poings-vifs-comme-l-eclair-francais-one-piece-card-game": false,
   "https://www.poke-geek.fr/products/display-op-12-l-heritage-du-maitre-one-piece-card-game-francais": false,
