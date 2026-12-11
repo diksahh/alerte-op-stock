@@ -34,7 +34,7 @@
    "modele": "/recherche?controller=search&s={q}"
   },
   "BCD Jeux": {
-   "diag": "1 page(s) lue(s), 257 liens",
+   "diag": "1 page(s) lue(s), 258 liens, écartés ex. : LOL Riftbound: Vendetta - Display 24 Boosters FR 119,90 € LOL Riftboun",
    "methode": "html"
   },
   "Blazing Tail": {
@@ -67,7 +67,7 @@
   },
   "Le Comptoir des Écoliers": {},
   "LorenZone": {
-   "diag": "1184 produits lus sur le site, écartés ex. : Display - Les Guerriers Les Plus Puissants Au Monde / OP-17 (Japonais) | Display - Deck Pour Débutant",
+   "diag": "1186 produits lus sur le site, écartés ex. : Display - Les Guerriers Les Plus Puissants Au Monde / OP-17 (Japonais) | Display - Deck Pour Débutant",
    "methode": "shopify"
   },
   "Ludum": {
@@ -78,7 +78,7 @@
    "modele": "/?s={q}&post_type=product"
   },
   "Micromania": {
-   "diag": "1 page(s) lue(s), 120 liens, écartés ex. : Box de Boosters One Piece Box de Boosters One Piece box de boosters On | Protection Display Anti Uv Pokemon 5mm | Evoretro Protection Display A",
+   "diag": "1 page(s) lue(s), 0 liens",
    "methode": "html"
   },
   "Next Hobby": {
@@ -86,7 +86,7 @@
    "modele": "/?s={q}&post_type=product"
   },
   "Outpost Brussels": {
-   "diag": "69 produits lus sur le site, écartés ex. : One Piece - Arkane Shield - Acrylic Display Protection  EU/US Anti UV",
+   "diag": "73 produits lus sur le site, écartés ex. : One Piece - Arkane Shield - Acrylic Display Protection  EU/US Anti UV | One Piece - OP19 - Come In, World Booster Display (24) - EN",
    "methode": "shopify"
   },
   "Parkage": {
@@ -94,7 +94,7 @@
    "methode": "html"
   },
   "Philibert": {
-   "diag": "3 page(s) lue(s), 1248 liens, écartés ex. : One Piece The Card Game - OP-14 - The Azure Sea's Seven - Japanese 24  | One Piece The Card Game - OP-17 The World's Strongest Warriors - Japan",
+   "diag": "3 page(s) lue(s), 1260 liens, écartés ex. : One Piece The Card Game - OP-14 - The Azure Sea's Seven - Japanese 24  | One Piece The Card Game - OP-17 The World's Strongest Warriors - Japan",
    "methode": "html",
    "modele": "/recherche?controller=search&search_query={q}"
   },
@@ -109,7 +109,7 @@
   },
   "Poke-Geek": {
    "methode": "html",
-   "modele": "/search?text={q}"
+   "modele": "/search?q={q}&type=product"
   },
   "Shop TCG": {
    "diag": "3 page(s) lue(s), 369 liens, écartés ex. : Display One Piece OP-17 JP Bandai 129,90 € Continuer mes achats Stock  | Display One Piece OP-17 JP Bandai 129,90 € Continuer mes achats Stock ",
@@ -122,7 +122,7 @@
    "methode": "html"
   },
   "Ultrajeux": {
-   "diag": "1 page(s) lue(s), 473 liens, écartés ex. : Tin Box Tin Box cat 1 2 37 tin box | Mini-Tin Mini-Tin cat 1 4 488 mini tin",
+   "diag": "1 page(s) lue(s), 475 liens, écartés ex. : Tin Box Tin Box cat 1 2 37 tin box | Mini-Tin Mini-Tin cat 1 4 488 mini tin",
    "methode": "html"
   },
   "Underpaid Collectibles": {
@@ -260,6 +260,8 @@
   "https://outpostbrussels.be/products/one-piece-eb-03-extra-booster-display-24-boosters-en": false,
   "https://outpostbrussels.be/products/one-piece-eb-05-display-de-boosters-heroines-edition-vol-2-24-fr": false,
   "https://outpostbrussels.be/products/one-piece-eb-05-heroines-edition-vol-2-booster-display-24-en": false,
+  "https://outpostbrussels.be/products/one-piece-eb-06-east-blue-display-de-24-boosters-fr": false,
+  "https://outpostbrussels.be/products/one-piece-eb06-east-blue-booster-display-24-en": false,
   "https://outpostbrussels.be/products/one-piece-op-13-carrying-on-his-will-display-booster-en": false,
   "https://outpostbrussels.be/products/one-piece-op-15-adventure-on-kami-s-island-booster-display-24-en": false,
   "https://outpostbrussels.be/products/one-piece-op-15-adventure-on-kami-s-island-booster-display-24-fr": false,
@@ -493,6 +495,8 @@
   "https://www.poke-geek.fr/products/display-one-piece-card-game-two-legends-op-08-version-anglaise": false,
   "https://www.poke-geek.fr/products/display-one-piece-eb03-heroines-edition-anglais": false,
   "https://www.poke-geek.fr/products/display-one-piece-op-18-la-domination-de-dieu-24-boosters-francais": true,
+  "https://www.poke-geek.fr/products/display-one-piece-op-18-la-domination-de-dieu-24-boosters-francais?_pos=1&_sid=4ed51f0ee&_ss=r": true,
+  "https://www.poke-geek.fr/products/display-one-piece-op-18-la-domination-de-dieu-24-boosters-francais?_pos=1&_sid=e04c8186d&_ss=r": true,
   "https://www.poke-geek.fr/products/display-one-piece-op-18-the-dominance-of-god-24-boosters-anglais": true,
   "https://www.poke-geek.fr/products/display-one-piece-op06-anglais": false,
   "https://www.poke-geek.fr/products/display-one-piece-tcg-sang-royal-op10-24-boosters-edition-fr-scelle": false,
