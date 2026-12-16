@@ -34,7 +34,7 @@
    "modele": "/recherche?controller=search&s={q}"
   },
   "BCD Jeux": {
-   "diag": "1 page(s) lue(s), 258 liens, écartés ex. : LOL Riftbound: Vendetta - Display 24 Boosters FR 119,90 € LOL Riftboun",
+   "diag": "1 page(s) lue(s), 258 liens",
    "methode": "html"
   },
   "Blazing Tail": {
@@ -94,7 +94,7 @@
    "methode": "html"
   },
   "Philibert": {
-   "diag": "3 page(s) lue(s), 1263 liens, écartés ex. : One Piece The Card Game - OP-14 - The Azure Sea's Seven - Japanese 24  | One Piece The Card Game - OP-17 The World's Strongest Warriors - Japan",
+   "diag": "3 page(s) lue(s), 1266 liens, écartés ex. : One Piece The Card Game - OP-14 - The Azure Sea's Seven - Japanese 24  | One Piece The Card Game - OP-17 The World's Strongest Warriors - Japan",
    "methode": "html",
    "modele": "/recherche?controller=search&search_query={q}"
   },
@@ -103,7 +103,7 @@
    "modele": "/?s={q}&post_type=product"
   },
   "Play-In": {
-   "diag": "1 page(s) lue(s), 34 liens",
+   "diag": "1 page(s) lue(s), 32 liens",
    "methode": "html",
    "modele": "/recherche?controller=search&s={q}"
   },
@@ -112,7 +112,7 @@
    "modele": "/search?q={q}&type=product"
   },
   "Shop TCG": {
-   "diag": "3 page(s) lue(s), 369 liens, écartés ex. : Display One Piece OP-17 JP Bandai 129,90 € Continuer mes achats Stock  | Display One Piece OP-17 JP Bandai 129,90 € Continuer mes achats Stock ",
+   "diag": "3 page(s) lue(s), 370 liens, écartés ex. : Display One Piece OP-17 JP Bandai 129,90 € Continuer mes achats Stock  | Display One Piece OP-17 JP Bandai 129,90 € Continuer mes achats Stock ",
    "methode": "html"
   },
   "Smyths Toys": {
@@ -137,6 +137,7 @@
   "https://cardcosmos.de/en/products/one-piece-card-game-op-08-two-legends-booster-box-english": false,
   "https://cardcosmos.de/en/products/one-piece-card-game-op15-adventure-on-kami-s-island-booster-display-english": false,
   "https://cardcosmos.de/en/products/one-piece-card-game-op18-the-dominance-of-god-booster-display-english": false,
+  "https://cardcosmos.de/en/products/one-piece-card-game-op18-the-dominance-of-god-booster-display-english?_pos=9&_sid=0e97d5f16&_ss=r": true,
   "https://cardcosmos.de/en/products/one-piece-card-game-op18-the-dominance-of-god-booster-display-english?_pos=9&_sid=27e0cc236&_ss=r": true,
   "https://cardcosmos.de/en/products/one-piece-eb02-display-english": false,
   "https://cardcosmos.de/en/products/one-piece-o-nami-event-pack-op06-101-promotional-cards-aog-10-gem-mint": false,
@@ -456,6 +457,7 @@
   "https://www.play-in.com/fr/produit/663265/display-de-24-boosters-op-17-les-guerriers-les-plus-puissants-au-monde-one-piece-en": false,
   "https://www.play-in.com/fr/produit/685638/display-de-24-boosters-one-piece-tcg-la-domination-de-dieu-op-18-fr": false,
   "https://www.play-in.com/fr/produit/685640/display-de-24-boosters-one-piece-tcg-la-domination-de-dieu-op-18-en": false,
+  "https://www.poke-geek.fr/fr-us/products/display-one-piece-eb-05-24-boosters-francais?_pos=3&_sid=13a5e12dd&_ss=r": true,
   "https://www.poke-geek.fr/fr-us/products/display-one-piece-eb-05-24-boosters-francais?_pos=3&_sid=3dbf598b8&_ss=r": true,
   "https://www.poke-geek.fr/fr-us/products/display-one-piece-eb-05-24-boosters-francais?_pos=3&_sid=654f723da&_ss=r": true,
   "https://www.poke-geek.fr/fr-us/products/display-one-piece-eb-05-24-boosters-francais?_pos=3&_sid=ae3bc77f8&_ss=r": true,
@@ -463,6 +465,7 @@
   "https://www.poke-geek.fr/fr-us/products/display-one-piece-eb-05-24-boosters-francais?_pos=4&_sid=2e506bd75&_ss=r": true,
   "https://www.poke-geek.fr/fr-us/products/display-one-piece-eb-05-24-boosters-francais?_pos=4&_sid=d94024d69&_ss=r": true,
   "https://www.poke-geek.fr/fr-us/products/display-one-piece-op-18-la-domination-de-dieu-24-boosters-francais": true,
+  "https://www.poke-geek.fr/fr-us/products/display-one-piece-op-18-la-domination-de-dieu-24-boosters-francais?_pos=1&_sid=13a5e12dd&_ss=r": true,
   "https://www.poke-geek.fr/fr-us/products/display-one-piece-op-18-la-domination-de-dieu-24-boosters-francais?_pos=1&_sid=2e506bd75&_ss=r": true,
   "https://www.poke-geek.fr/fr-us/products/display-one-piece-op-18-la-domination-de-dieu-24-boosters-francais?_pos=1&_sid=3dbf598b8&_ss=r": true,
   "https://www.poke-geek.fr/fr-us/products/display-one-piece-op-18-la-domination-de-dieu-24-boosters-francais?_pos=1&_sid=654f723da&_ss=r": true,
@@ -473,6 +476,7 @@
   "https://www.poke-geek.fr/fr-us/products/display-one-piece-op17-the-worlds-strongest-warriors-24-boosters-anglais?_pos=10&_sid=2e506bd75&_ss=r": true,
   "https://www.poke-geek.fr/fr-us/products/display-one-piece-op17-the-worlds-strongest-warriors-24-boosters-anglais?_pos=10&_sid=ae3bc77f8&_ss=r": true,
   "https://www.poke-geek.fr/fr-us/products/display-one-piece-op17-the-worlds-strongest-warriors-24-boosters-anglais?_pos=11&_sid=d94024d69&_ss=r": true,
+  "https://www.poke-geek.fr/fr-us/products/display-one-piece-op17-the-worlds-strongest-warriors-24-boosters-anglais?_pos=6&_sid=13a5e12dd&_ss=r": true,
   "https://www.poke-geek.fr/fr-us/products/display-one-piece-op17-the-worlds-strongest-warriors-24-boosters-anglais?_pos=6&_sid=3dbf598b8&_ss=r": true,
   "https://www.poke-geek.fr/fr-us/products/display-one-piece-op17-the-worlds-strongest-warriors-24-boosters-anglais?_pos=7&_sid=d642bc799&_ss=r": true,
   "https://www.poke-geek.fr/fr-us/products/display-one-piece-op17-the-worlds-strongest-warriors-24-boosters-anglais?_pos=9&_sid=654f723da&_ss=r": true,
@@ -516,6 +520,8 @@
   "https://www.poke-geek.fr/products/display-one-piece-card-game-prb-02-the-best-vol-2-francais": false,
   "https://www.poke-geek.fr/products/display-one-piece-card-game-romance-dawn-op01": false,
   "https://www.poke-geek.fr/products/display-one-piece-card-game-two-legends-op-08-version-anglaise": false,
+  "https://www.poke-geek.fr/products/display-one-piece-eb-05-24-boosters-francais?_pos=2&_sid=13a5e12dd&_ss=r": true,
+  "https://www.poke-geek.fr/products/display-one-piece-eb-05-24-boosters-francais?_pos=3&_sid=13a5e12dd&_ss=r": true,
   "https://www.poke-geek.fr/products/display-one-piece-eb-05-24-boosters-francais?_pos=3&_sid=2e506bd75&_ss=r": true,
   "https://www.poke-geek.fr/products/display-one-piece-eb-05-24-boosters-francais?_pos=3&_sid=3dbf598b8&_ss=r": true,
   "https://www.poke-geek.fr/products/display-one-piece-eb-05-24-boosters-francais?_pos=3&_sid=654f723da&_ss=r": true,
@@ -526,18 +532,21 @@
   "https://www.poke-geek.fr/products/display-one-piece-eb-05-24-boosters-francais?_pos=5&_sid=07d139696&_ss=r": true,
   "https://www.poke-geek.fr/products/display-one-piece-eb-05-24-boosters-francais?_pos=5&_sid=1ba2189df&_ss=r": true,
   "https://www.poke-geek.fr/products/display-one-piece-eb-05-24-boosters-francais?_pos=5&_sid=844f04acc&_ss=r": true,
+  "https://www.poke-geek.fr/products/display-one-piece-eb-05-24-boosters-francais?_pos=5&_sid=97725cffa&_ss=r": true,
   "https://www.poke-geek.fr/products/display-one-piece-eb-05-24-boosters-francais?_pos=5&_sid=afcce5f28&_ss=r": true,
   "https://www.poke-geek.fr/products/display-one-piece-eb-05-24-boosters-francais?_pos=5&_sid=fe501b15b&_ss=r": true,
   "https://www.poke-geek.fr/products/display-one-piece-eb-05-24-boosters-francais?_pos=6&_sid=d4d292531&_ss=r": true,
   "https://www.poke-geek.fr/products/display-one-piece-eb03-heroines-edition-anglais": false,
   "https://www.poke-geek.fr/products/display-one-piece-op-18-la-domination-de-dieu-24-boosters-francais": true,
   "https://www.poke-geek.fr/products/display-one-piece-op-18-la-domination-de-dieu-24-boosters-francais?_pos=1&_sid=07d139696&_ss=r": true,
+  "https://www.poke-geek.fr/products/display-one-piece-op-18-la-domination-de-dieu-24-boosters-francais?_pos=1&_sid=13a5e12dd&_ss=r": true,
   "https://www.poke-geek.fr/products/display-one-piece-op-18-la-domination-de-dieu-24-boosters-francais?_pos=1&_sid=1ba2189df&_ss=r": true,
   "https://www.poke-geek.fr/products/display-one-piece-op-18-la-domination-de-dieu-24-boosters-francais?_pos=1&_sid=2e506bd75&_ss=r": true,
   "https://www.poke-geek.fr/products/display-one-piece-op-18-la-domination-de-dieu-24-boosters-francais?_pos=1&_sid=3dbf598b8&_ss=r": true,
   "https://www.poke-geek.fr/products/display-one-piece-op-18-la-domination-de-dieu-24-boosters-francais?_pos=1&_sid=4ed51f0ee&_ss=r": true,
   "https://www.poke-geek.fr/products/display-one-piece-op-18-la-domination-de-dieu-24-boosters-francais?_pos=1&_sid=654f723da&_ss=r": true,
   "https://www.poke-geek.fr/products/display-one-piece-op-18-la-domination-de-dieu-24-boosters-francais?_pos=1&_sid=844f04acc&_ss=r": true,
+  "https://www.poke-geek.fr/products/display-one-piece-op-18-la-domination-de-dieu-24-boosters-francais?_pos=1&_sid=97725cffa&_ss=r": true,
   "https://www.poke-geek.fr/products/display-one-piece-op-18-la-domination-de-dieu-24-boosters-francais?_pos=1&_sid=ae3bc77f8&_ss=r": true,
   "https://www.poke-geek.fr/products/display-one-piece-op-18-la-domination-de-dieu-24-boosters-francais?_pos=1&_sid=afcce5f28&_ss=r": true,
   "https://www.poke-geek.fr/products/display-one-piece-op-18-la-domination-de-dieu-24-boosters-francais?_pos=1&_sid=d4d292531&_ss=r": true,
@@ -551,8 +560,11 @@
   "https://www.poke-geek.fr/products/display-one-piece-op17-the-worlds-strongest-warriors-24-boosters-anglais?_pos=10&_sid=ae3bc77f8&_ss=r": true,
   "https://www.poke-geek.fr/products/display-one-piece-op17-the-worlds-strongest-warriors-24-boosters-anglais?_pos=11&_sid=d94024d69&_ss=r": true,
   "https://www.poke-geek.fr/products/display-one-piece-op17-the-worlds-strongest-warriors-24-boosters-anglais?_pos=14&_sid=1ba2189df&_ss=r": true,
+  "https://www.poke-geek.fr/products/display-one-piece-op17-the-worlds-strongest-warriors-24-boosters-anglais?_pos=14&_sid=97725cffa&_ss=r": true,
   "https://www.poke-geek.fr/products/display-one-piece-op17-the-worlds-strongest-warriors-24-boosters-anglais?_pos=14&_sid=fe501b15b&_ss=r": true,
+  "https://www.poke-geek.fr/products/display-one-piece-op17-the-worlds-strongest-warriors-24-boosters-anglais?_pos=6&_sid=13a5e12dd&_ss=r": true,
   "https://www.poke-geek.fr/products/display-one-piece-op17-the-worlds-strongest-warriors-24-boosters-anglais?_pos=6&_sid=3dbf598b8&_ss=r": true,
+  "https://www.poke-geek.fr/products/display-one-piece-op17-the-worlds-strongest-warriors-24-boosters-anglais?_pos=7&_sid=13a5e12dd&_ss=r": true,
   "https://www.poke-geek.fr/products/display-one-piece-op17-the-worlds-strongest-warriors-24-boosters-anglais?_pos=7&_sid=d642bc799&_ss=r": true,
   "https://www.poke-geek.fr/products/display-one-piece-op17-the-worlds-strongest-warriors-24-boosters-anglais?_pos=9&_sid=654f723da&_ss=r": true,
   "https://www.poke-geek.fr/products/display-one-piece-tcg-sang-royal-op10-24-boosters-edition-fr-scelle": false,
