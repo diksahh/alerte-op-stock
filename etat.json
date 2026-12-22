@@ -34,7 +34,7 @@
    "modele": "/recherche?controller=search&s={q}"
   },
   "BCD Jeux": {
-   "diag": "1 page(s) lue(s), 258 liens",
+   "diag": "1 page(s) lue(s), 258 liens, écartés ex. : Riftbound : Radiance - Display 24 booster FR 107,91 € Riftbound : Radi",
    "methode": "html"
   },
   "Blazing Tail": {
@@ -314,6 +314,7 @@
   "https://underpaidcollectibles.com/en-us/products/one-piece-tcg-the-dominance-of-god-op-18-display?_pos=1&_sid=da0da6291&_ss=r": true,
   "https://underpaidcollectibles.com/en-us/products/one-piece-tcg-the-dominance-of-god-op-18-display?_pos=1&_sid=dedc5166a&_ss=r": true,
   "https://underpaidcollectibles.com/en-us/products/one-piece-tcg-the-dominance-of-god-op-18-display?_pos=1&_sid=e7f111f32&_ss=r": true,
+  "https://underpaidcollectibles.com/en-us/products/one-piece-tcg-the-dominance-of-god-op-18-display?_pos=1&_sid=f14cc236a&_ss=r": true,
   "https://underpaidcollectibles.com/en-us/products/one-piece-tcg-the-dominance-of-god-op-18-display?_pos=1&_sid=f62fb4b83&_ss=r": true,
   "https://underpaidcollectibles.com/en-us/products/one-piece-tcg-the-dominance-of-god-op-18-display?_pos=1&_sid=fad3dccab&_ss=r": true,
   "https://underpaidcollectibles.com/en/collections/tcgs/products/one-piece-tcg-the-dominance-of-god-op-18-display": true,
@@ -358,8 +359,10 @@
   "https://underpaidcollectibles.com/en/products/one-piece-tcg-the-dominance-of-god-op-18-display?_pos=1&_sid=da0da6291&_ss=r": true,
   "https://underpaidcollectibles.com/en/products/one-piece-tcg-the-dominance-of-god-op-18-display?_pos=1&_sid=dedc5166a&_ss=r": true,
   "https://underpaidcollectibles.com/en/products/one-piece-tcg-the-dominance-of-god-op-18-display?_pos=1&_sid=e7f111f32&_ss=r": true,
+  "https://underpaidcollectibles.com/en/products/one-piece-tcg-the-dominance-of-god-op-18-display?_pos=1&_sid=f14cc236a&_ss=r": true,
   "https://underpaidcollectibles.com/en/products/one-piece-tcg-the-dominance-of-god-op-18-display?_pos=1&_sid=f62fb4b83&_ss=r": true,
   "https://underpaidcollectibles.com/en/products/one-piece-tcg-the-dominance-of-god-op-18-display?_pos=1&_sid=fad3dccab&_ss=r": true,
+  "https://underpaidcollectibles.com/en/products/one-piece-tcg-the-dominance-of-god-op-18-display?_pos=2&_sid=6017bb79f&_ss=r": true,
   "https://underpaidcollectibles.com/en/products/one-piece-tcg-the-dominance-of-god-op-18-display?_pos=3&_sid=00b14ae76&_ss=r": true,
   "https://underpaidcollectibles.com/en/products/one-piece-tcg-the-dominance-of-god-op-18-display?_pos=3&_sid=064be4f37&_ss=r": true,
   "https://underpaidcollectibles.com/en/products/one-piece-tcg-the-dominance-of-god-op-18-display?_pos=3&_sid=111ca44de&_ss=r": true,
@@ -574,6 +577,7 @@
   "https://www.poke-geek.fr/fr-us/products/display-one-piece-op17-the-worlds-strongest-warriors-24-boosters-anglais?_pos=2&_sid=634481b17&_ss=r": true,
   "https://www.poke-geek.fr/fr-us/products/display-one-piece-op17-the-worlds-strongest-warriors-24-boosters-anglais?_pos=2&_sid=94612d5c9&_ss=r": true,
   "https://www.poke-geek.fr/fr-us/products/display-one-piece-op17-the-worlds-strongest-warriors-24-boosters-anglais?_pos=2&_sid=af7cdf8d5&_ss=r": true,
+  "https://www.poke-geek.fr/fr-us/products/display-one-piece-op17-the-worlds-strongest-warriors-24-boosters-anglais?_pos=2&_sid=d15548455&_ss=r": true,
   "https://www.poke-geek.fr/fr-us/products/display-one-piece-op17-the-worlds-strongest-warriors-24-boosters-anglais?_pos=2&_sid=df53c1697&_ss=r": true,
   "https://www.poke-geek.fr/fr-us/products/display-one-piece-op17-the-worlds-strongest-warriors-24-boosters-anglais?_pos=2&_sid=e0f57d298&_ss=r": true,
   "https://www.poke-geek.fr/fr-us/products/display-one-piece-op17-the-worlds-strongest-warriors-24-boosters-anglais?_pos=2&_sid=e6daf2d36&_ss=r": true,
@@ -730,6 +734,7 @@
   "https://www.poke-geek.fr/products/display-one-piece-op17-the-worlds-strongest-warriors-24-boosters-anglais?_pos=2&_sid=634481b17&_ss=r": true,
   "https://www.poke-geek.fr/products/display-one-piece-op17-the-worlds-strongest-warriors-24-boosters-anglais?_pos=2&_sid=94612d5c9&_ss=r": true,
   "https://www.poke-geek.fr/products/display-one-piece-op17-the-worlds-strongest-warriors-24-boosters-anglais?_pos=2&_sid=af7cdf8d5&_ss=r": true,
+  "https://www.poke-geek.fr/products/display-one-piece-op17-the-worlds-strongest-warriors-24-boosters-anglais?_pos=2&_sid=d15548455&_ss=r": true,
   "https://www.poke-geek.fr/products/display-one-piece-op17-the-worlds-strongest-warriors-24-boosters-anglais?_pos=2&_sid=df53c1697&_ss=r": true,
   "https://www.poke-geek.fr/products/display-one-piece-op17-the-worlds-strongest-warriors-24-boosters-anglais?_pos=2&_sid=e0f57d298&_ss=r": true,
   "https://www.poke-geek.fr/products/display-one-piece-op17-the-worlds-strongest-warriors-24-boosters-anglais?_pos=2&_sid=e6daf2d36&_ss=r": true,
@@ -755,6 +760,7 @@
   "https://www.poke-geek.fr/products/display-one-piece-op17-the-worlds-strongest-warriors-24-boosters-anglais?_pos=6&_sid=b580f2326&_ss=r": true,
   "https://www.poke-geek.fr/products/display-one-piece-op17-the-worlds-strongest-warriors-24-boosters-anglais?_pos=6&_sid=b9837f9fd&_ss=r": true,
   "https://www.poke-geek.fr/products/display-one-piece-op17-the-worlds-strongest-warriors-24-boosters-anglais?_pos=6&_sid=d9c9742ea&_ss=r": true,
+  "https://www.poke-geek.fr/products/display-one-piece-op17-the-worlds-strongest-warriors-24-boosters-anglais?_pos=6&_sid=f03142d50&_ss=r": true,
   "https://www.poke-geek.fr/products/display-one-piece-op17-the-worlds-strongest-warriors-24-boosters-anglais?_pos=7&_sid=089e3556a&_ss=r": true,
   "https://www.poke-geek.fr/products/display-one-piece-op17-the-worlds-strongest-warriors-24-boosters-anglais?_pos=7&_sid=12fdce958&_ss=r": true,
   "https://www.poke-geek.fr/products/display-one-piece-op17-the-worlds-strongest-warriors-24-boosters-anglais?_pos=7&_sid=13a5e12dd&_ss=r": true,
