@@ -111,7 +111,6 @@
    "modele": "/search?q={q}&type=product"
   },
   "Shop TCG": {
-   "diag": "3 page(s) lue(s), 355 liens, écartés ex. : Display One Piece OP-17 JP Bandai 129,90 € Continuer mes achats Stock  | Display One Piece OP-17 JP Bandai 129,90 € Continuer mes achats Stock ",
    "methode": "html"
   },
   "Smyths Toys": {
@@ -316,6 +315,7 @@
   "https://underpaidcollectibles.com/en-us/products/one-piece-tcg-the-dominance-of-god-op-18-display?_pos=1&_sid=da0da6291&_ss=r": true,
   "https://underpaidcollectibles.com/en-us/products/one-piece-tcg-the-dominance-of-god-op-18-display?_pos=1&_sid=dedc5166a&_ss=r": true,
   "https://underpaidcollectibles.com/en-us/products/one-piece-tcg-the-dominance-of-god-op-18-display?_pos=1&_sid=e7f111f32&_ss=r": true,
+  "https://underpaidcollectibles.com/en-us/products/one-piece-tcg-the-dominance-of-god-op-18-display?_pos=1&_sid=e8c66aae9&_ss=r": true,
   "https://underpaidcollectibles.com/en-us/products/one-piece-tcg-the-dominance-of-god-op-18-display?_pos=1&_sid=f14cc236a&_ss=r": true,
   "https://underpaidcollectibles.com/en-us/products/one-piece-tcg-the-dominance-of-god-op-18-display?_pos=1&_sid=f62fb4b83&_ss=r": true,
   "https://underpaidcollectibles.com/en-us/products/one-piece-tcg-the-dominance-of-god-op-18-display?_pos=1&_sid=fad3dccab&_ss=r": true,
@@ -363,11 +363,13 @@
   "https://underpaidcollectibles.com/en/products/one-piece-tcg-the-dominance-of-god-op-18-display?_pos=1&_sid=da0da6291&_ss=r": true,
   "https://underpaidcollectibles.com/en/products/one-piece-tcg-the-dominance-of-god-op-18-display?_pos=1&_sid=dedc5166a&_ss=r": true,
   "https://underpaidcollectibles.com/en/products/one-piece-tcg-the-dominance-of-god-op-18-display?_pos=1&_sid=e7f111f32&_ss=r": true,
+  "https://underpaidcollectibles.com/en/products/one-piece-tcg-the-dominance-of-god-op-18-display?_pos=1&_sid=e8c66aae9&_ss=r": true,
   "https://underpaidcollectibles.com/en/products/one-piece-tcg-the-dominance-of-god-op-18-display?_pos=1&_sid=f14cc236a&_ss=r": true,
   "https://underpaidcollectibles.com/en/products/one-piece-tcg-the-dominance-of-god-op-18-display?_pos=1&_sid=f62fb4b83&_ss=r": true,
   "https://underpaidcollectibles.com/en/products/one-piece-tcg-the-dominance-of-god-op-18-display?_pos=1&_sid=fad3dccab&_ss=r": true,
   "https://underpaidcollectibles.com/en/products/one-piece-tcg-the-dominance-of-god-op-18-display?_pos=2&_sid=3d40561e4&_ss=r": true,
   "https://underpaidcollectibles.com/en/products/one-piece-tcg-the-dominance-of-god-op-18-display?_pos=2&_sid=6017bb79f&_ss=r": true,
+  "https://underpaidcollectibles.com/en/products/one-piece-tcg-the-dominance-of-god-op-18-display?_pos=2&_sid=67f39d79d&_ss=r": true,
   "https://underpaidcollectibles.com/en/products/one-piece-tcg-the-dominance-of-god-op-18-display?_pos=2&_sid=70794dbe4&_ss=r": true,
   "https://underpaidcollectibles.com/en/products/one-piece-tcg-the-dominance-of-god-op-18-display?_pos=3&_sid=00b14ae76&_ss=r": true,
   "https://underpaidcollectibles.com/en/products/one-piece-tcg-the-dominance-of-god-op-18-display?_pos=3&_sid=064be4f37&_ss=r": true,
@@ -588,6 +590,7 @@
   "https://www.poke-geek.fr/fr-us/products/display-one-piece-op17-the-worlds-strongest-warriors-24-boosters-anglais?_pos=2&_sid=df53c1697&_ss=r": true,
   "https://www.poke-geek.fr/fr-us/products/display-one-piece-op17-the-worlds-strongest-warriors-24-boosters-anglais?_pos=2&_sid=e0f57d298&_ss=r": true,
   "https://www.poke-geek.fr/fr-us/products/display-one-piece-op17-the-worlds-strongest-warriors-24-boosters-anglais?_pos=2&_sid=e6daf2d36&_ss=r": true,
+  "https://www.poke-geek.fr/fr-us/products/display-one-piece-op17-the-worlds-strongest-warriors-24-boosters-anglais?_pos=3&_sid=0dcbd2b54&_ss=r": true,
   "https://www.poke-geek.fr/fr-us/products/display-one-piece-op17-the-worlds-strongest-warriors-24-boosters-anglais?_pos=3&_sid=187a2c50c&_ss=r": true,
   "https://www.poke-geek.fr/fr-us/products/display-one-piece-op17-the-worlds-strongest-warriors-24-boosters-anglais?_pos=3&_sid=31fe95213&_ss=r": true,
   "https://www.poke-geek.fr/fr-us/products/display-one-piece-op17-the-worlds-strongest-warriors-24-boosters-anglais?_pos=3&_sid=479f8a83d&_ss=r": true,
@@ -747,6 +750,7 @@
   "https://www.poke-geek.fr/products/display-one-piece-op17-the-worlds-strongest-warriors-24-boosters-anglais?_pos=2&_sid=df53c1697&_ss=r": true,
   "https://www.poke-geek.fr/products/display-one-piece-op17-the-worlds-strongest-warriors-24-boosters-anglais?_pos=2&_sid=e0f57d298&_ss=r": true,
   "https://www.poke-geek.fr/products/display-one-piece-op17-the-worlds-strongest-warriors-24-boosters-anglais?_pos=2&_sid=e6daf2d36&_ss=r": true,
+  "https://www.poke-geek.fr/products/display-one-piece-op17-the-worlds-strongest-warriors-24-boosters-anglais?_pos=3&_sid=0dcbd2b54&_ss=r": true,
   "https://www.poke-geek.fr/products/display-one-piece-op17-the-worlds-strongest-warriors-24-boosters-anglais?_pos=3&_sid=187a2c50c&_ss=r": true,
   "https://www.poke-geek.fr/products/display-one-piece-op17-the-worlds-strongest-warriors-24-boosters-anglais?_pos=3&_sid=2b5aff737&_ss=r": true,
   "https://www.poke-geek.fr/products/display-one-piece-op17-the-worlds-strongest-warriors-24-boosters-anglais?_pos=3&_sid=31fe95213&_ss=r": true,
@@ -778,6 +782,7 @@
   "https://www.poke-geek.fr/products/display-one-piece-op17-the-worlds-strongest-warriors-24-boosters-anglais?_pos=7&_sid=13a5e12dd&_ss=r": true,
   "https://www.poke-geek.fr/products/display-one-piece-op17-the-worlds-strongest-warriors-24-boosters-anglais?_pos=7&_sid=19b8ea7f8&_ss=r": true,
   "https://www.poke-geek.fr/products/display-one-piece-op17-the-worlds-strongest-warriors-24-boosters-anglais?_pos=7&_sid=716e403d3&_ss=r": true,
+  "https://www.poke-geek.fr/products/display-one-piece-op17-the-worlds-strongest-warriors-24-boosters-anglais?_pos=7&_sid=becaf1d27&_ss=r": true,
   "https://www.poke-geek.fr/products/display-one-piece-op17-the-worlds-strongest-warriors-24-boosters-anglais?_pos=7&_sid=d642bc799&_ss=r": true,
   "https://www.poke-geek.fr/products/display-one-piece-op17-the-worlds-strongest-warriors-24-boosters-anglais?_pos=8&_sid=1c47835b3&_ss=r": true,
   "https://www.poke-geek.fr/products/display-one-piece-op17-the-worlds-strongest-warriors-24-boosters-anglais?_pos=8&_sid=3f4431823&_ss=r": true,
